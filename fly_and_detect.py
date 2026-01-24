@@ -16,11 +16,11 @@ from datetime import datetime
 import sys
 
 print("\n" + "="*70)
-print("     🚁 COMPLETE DRONE OBJECT DETECTION SYSTEM 🚁")
+print("COMPLETE DRONE OBJECT DETECTION SYSTEM")
 print("="*70 + "\n")
 
 # ========================================================================
-# ⚠️ CONFIGURE THESE SETTINGS FOR YOUR SETUP
+# CONFIGURE THESE SETTINGS FOR YOUR SETUP
 # ========================================================================
 
 # VIDEO SOURCE
@@ -92,7 +92,7 @@ try:
         db_path=DB_NAME
     )
     
-    print("✓ System initialized\n")
+    print(" System initialized\n")
     
     # Start detection
     system.start_detection(
@@ -105,7 +105,7 @@ try:
         allowed_classes=ALLOWED_CLASSES
     )
     
-    print("\n✓ Flight complete!")
+    print("\n Flight complete!")
     print(f"\nFiles created:")
     print(f"  • Database: {DB_NAME}")
     if SAVE_VIDEO:
@@ -119,11 +119,11 @@ try:
     print("  3. Generate reports: python utils/analysis_report.py")
 
 except KeyboardInterrupt:
-    print("\n\n⚠ Stopped by user (Ctrl+C)")
+    print("\n\n Stopped by user (Ctrl+C)")
     print("Flight data saved up to interruption point")
     
 except Exception as e:
-    print(f"\n✗ ERROR: {e}")
+    print(f"\n ERROR: {e}")
     print("\nTroubleshooting:")
     print("  1. Check camera index is correct")
     print("     Run: python utils/find_camera.py")
