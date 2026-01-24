@@ -2,7 +2,7 @@
 
 A complete object detection system for drone video feeds with Pixhawk integration, GPS tracking, and advanced features.
 
-##  Project Structure
+## Project Structure
 
 ```
 DroneDetection/
@@ -26,7 +26,8 @@ DroneDetection/
 │
 ├── analysis/                   # Data analysis tools
 │   ├── __init__.py
-│   └── database_viewer.py     # Database analytics & visualization
+│   ├── database_viewer.py     # Database analytics & visualization
+│   └── kml_exporter.py        # Google Earth KML export
 │
 └── utils/                      # Utility scripts
     ├── __init__.py
@@ -38,7 +39,7 @@ DroneDetection/
     └── configure_alerts.py    # Setup email alerts
 ```
 
-##  Quick Start
+## Quick Start
 
 ### 1. Find Your Camera
 ```bash
@@ -60,7 +61,7 @@ Edit `fly_and_detect.py` and update:
 python fly_and_detect.py
 ```
 
-##  Post-Flight Analysis
+## Post-Flight Analysis
 
 ### View Results
 ```bash
@@ -77,7 +78,7 @@ python utils/export_kml.py
 python utils/analysis_report.py
 ```
 
-##  Configuration
+## Configuration
 
 ### Email Alerts
 ```bash
@@ -98,13 +99,13 @@ Edit `fly_and_detect.py`:
 | `USE_HEATMAP` | Generate detection heatmap |
 | `ALLOWED_CLASSES` | Filter specific object types |
 
-##  Dependencies
+## Dependencies
 
 ```bash
 pip install ultralytics opencv-python pymavlink pandas matplotlib numpy openpyxl
 ```
 
-##  Keyboard Controls (During Detection)
+## Keyboard Controls (During Detection)
 
 | Key | Action |
 |-----|--------|
@@ -112,7 +113,7 @@ pip install ultralytics opencv-python pymavlink pandas matplotlib numpy openpyxl
 | `s` | Save screenshot |
 | `h` | Toggle heatmap overlay |
 
-##  Output Files
+## Output Files
 
 After each flight, the following files are created:
 
@@ -121,13 +122,26 @@ After each flight, the following files are created:
 - `flight_heatmap.jpg` - Detection heatmap image
 - `alert_screenshots/` - Screenshots from email alerts
 
-##  Hardware Requirements
+## Hardware Requirements
 
 - USB Video Capture Card
 - VRX (Video Receiver)
 - Holybro SiK Radio (for telemetry)
 - Pixhawk-compatible flight controller
 
-##  License
+## Advanced Features
+
+- **Email Alerts** - Get notified when specific objects are detected
+- **Detection Zones** - Limit detection to specific areas of the frame
+- **Object Tracking** - Track the same object across multiple frames
+- **Heatmaps** - Visualize detection hotspots
+- **Google Earth Export** - See all detections on a map with GPS coordinates
+- **PDF Reports** - Generate professional analysis reports
+- **Excel Export** - Export full data to spreadsheets
+- **GPS Tagging** - Every detection includes GPS coordinates
+- **Class Filtering** - Detect only specific object types
+- **Video Recording** - Save annotated videos with detections
+
+## License
 
 MIT License
