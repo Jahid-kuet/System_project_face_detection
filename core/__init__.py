@@ -1,8 +1,8 @@
 """
-DroneDetection Core Module
-Contains the main detection engine and database functionality
+Face Detection Core Module
+Contains face detection and recognition engines
 """
 
-from .detector import DroneObjectDetector
+from .face_detector import FaceDetector
 
-__all__ = ['DroneObjectDetector']
+__all__ = ['FaceDetector']

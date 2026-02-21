@@ -1,13 +1,13 @@
 """
-DroneDetection Package
-Complete object detection system for drone video feeds
+"""FaceDetection Package
+Live camera face detection and recognition system
 """
 
-__version__ = "1.0.0"
-__author__ = "DroneDetection"
+__version__ = "2.0.0"
+__author__ = "FaceDetection"
 
 # Convenience imports
-from core.detector import DroneObjectDetector
+from core.face_detector import FaceDetector
 from integration.pixhawk import PixhawkObjectDetection
 from analysis.database_viewer import DetectionAnalyzer
 from features.tracking import ObjectTracker

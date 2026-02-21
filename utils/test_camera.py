@@ -5,7 +5,7 @@ Use this to verify your camera is working before running detection
 
 import cv2
 
-CAMERA_INDEX = 1  # ← Change to your camera number (run find_camera.py to discover)
+CAMERA_INDEX = 0  # ← Change to your camera number (run find_camera.py to discover)
 
 print(f"Opening camera {CAMERA_INDEX}...")
 print("Press 'q' to quit\n")
